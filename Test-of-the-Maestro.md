@@ -1,3 +1,12 @@
+## Information
+* Quest ID: ``````
+* Type: ``````
+* Race: ``````
+* Level: ``````
+* Starting NPC: ``````
+* Location : ``````
+* Reward : ``````
+
 ## Walkthrough
 1. Talk to Iron Gate's Lockirin (Dwarven Village). He explains that the Test singles out the best craftsman of the Dwarves. You must earn recommendations from each of three Elders to pass the test.
 2. Lockirin tells you to speak with the elders in the room and get their recommendations.

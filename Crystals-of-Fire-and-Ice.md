@@ -1,3 +1,4 @@
+## Information
 * Quest ID: ```306```
 * Type: ```Repeatable```
 * Race: ```all```

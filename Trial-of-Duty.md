@@ -1,3 +1,12 @@
+## Information
+* Quest ID: ``````
+* Type: ``````
+* Race: ``````
+* Level: ``````
+* Starting NPC: ``````
+* Location : ``````
+* Reward : ``````
+
 ## Walkthrough
 1. Talk to Grand Master Hannavalt (Giran). He tells you that a true Knight must fight for hir honor, not for power or glory. He then tells you to meet the Knights of each kingdom and perform their errands in order to perceive the duty of a true Knight. The first Knight to visit is Sir Aaron Tanford.
 2. Tanford is in front of a house southeast of the Wasteland. Talk to him.

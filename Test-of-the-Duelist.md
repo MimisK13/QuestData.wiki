@@ -1,4 +1,13 @@
-### Walkthrough
+## Information
+* Quest ID: ``````
+* Type: ``````
+* Race: ``````
+* Level: ``````
+* Starting NPC: ``````
+* Location : ``````
+* Reward : ``````
+
+## Walkthrough
 1. Talk to Duelist Kaien in Oren. He explains that a duelist is one who has extreme abilities with weapons. He gives you a list of 10 monsters to kill. Each monster type must be killed 10 times.
 2. Punchers are located in the middle of the wastelands.
 3. Noble Ant Leaders are deep in the Ant Nest.

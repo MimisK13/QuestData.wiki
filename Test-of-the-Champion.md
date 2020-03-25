@@ -1,4 +1,13 @@
-### Walkthrough
+## Information
+* Quest ID: ``````
+* Type: ``````
+* Race: ``````
+* Level: ``````
+* Starting NPC: ``````
+* Location : ``````
+* Reward : ``````
+
+## Walkthrough
 1. Talk to Veteran Ascalon in Giran. He wants to retire and pass down his Mark to someone young and skilled. He promises to give you the mark if you fight against the other tribes on his behalf.
 2. Talk to Mason in Dion
 3. Mason tells you to bring back 100 Heads of Ol Mahum Bloody Axe Elites which are found south of the road to Hunters Village.

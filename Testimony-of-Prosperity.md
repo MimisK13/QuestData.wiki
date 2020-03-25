@@ -1,3 +1,12 @@
+## Information
+* Quest ID: ``````
+* Type: ``````
+* Race: ``````
+* Level: ``````
+* Starting NPC: ``````
+* Location : ``````
+* Reward : `````
+
 ### Walkthrough
 1. Talk to Warehouse Keeper Parman (Giran). He tells you that abundance is the virtue of the Dwarves. It symbolizes value, productivity, fertile land, and a sound body. If you can find the tokens that represent each four meanings of abundance, you shall receive the Mark of Prosperity.
 2. Token of Wealth. Talk to Iron Gate's Lockirin (Dwarven Village).

@@ -1,3 +1,12 @@
+## Information
+* Quest ID: ``````
+* Type: ``````
+* Race: ``````
+* Level: ``````
+* Starting NPC: ``````
+* Location : ``````
+* Reward : ``````
+
 ### Walktrough
 1. Talk to Shadow Orim. He laments the prejudice against black magic, and warns that you should be prepared for contempt from everyone because of your pursuit of the Dark Arts. His test is that you obtain six jewels to help unlock the mysteries of Aklantoth's Box.
 2. Orim sends you to Trader Alexandria.

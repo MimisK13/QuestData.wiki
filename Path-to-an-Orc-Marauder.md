@@ -1,10 +1,11 @@
-* Quest ID: 
-* Type: 
-* Race: 
-* Level: 
-* Starting NPC: 
-* Location : 
-* Reward : 
+## Information
+* Quest ID: ``````
+* Type: ``````
+* Race: ``````
+* Level: ``````
+* Starting NPC: ``````
+* Location : ``````
+* Reward : ``````
 
 ## Walkthrough
 1. Talk to Prefect Karukia. Orc Raiders must prove that their courage does not fear even death, and has absolute loyality. You must perform two tasks. First, to prove courage, you must destroy the goblins that ruin this land. She gives you Goblin Dwelling Map.

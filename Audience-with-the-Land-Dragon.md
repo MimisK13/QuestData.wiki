@@ -1,3 +1,12 @@
+## Information
+* Quest ID: ``````
+* Type: ``````
+* Race: ``````
+* Level: ``````
+* Starting NPC: ``````
+* Location : ``````
+* Reward : ``````
+
 ## Walkthrough
 Seal Watchman Gabrielle warns that the land dragon, Antharas, has been awakened from its long slumber. According to her, the Lair of Antharas is surrounded by a magical field and is this unapproachable. However, the one who possesses the portal stone may be able to activate the heart of the field to pass through. Only the ones acknowledged by the seal watchmen may receive the stone. Follow Gabrielle's instructions and visit the other foud watchmen.
 1. Talk to Gabrielle. She tells you to go visit 4 Seal Watchers.

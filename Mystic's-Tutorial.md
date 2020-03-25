@@ -1,3 +1,4 @@
+## Information
 * Quest ID: ```202```
 * Type: ```One Time```
 * Race: ```Human Mystic```
@@ -11,4 +12,4 @@
 2. Kill the nearby Keltirs (there are various species) until you collect 4 Keltir Fangs.
 3. Give the 4 fangs to a Master. You get a token in return.
 4. Take Leaf of the Mothertree to Nerua (Elven Village).
-5.You receive a World Map.
+5. You receive a World Map.

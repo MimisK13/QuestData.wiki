@@ -1,3 +1,12 @@
+## Information
+* Quest ID: ``````
+* Type: ``````
+* Race: ``````
+* Level: ``````
+* Starting NPC: ``````
+* Location : ``````
+* Reward : ``````
+
 ## Walkthrough
 1. Talk to Master Dufner (Giran). He has sensed and evil in the realm of spirits. To look for clues, he is seeking a warrior who has great evasion and scouting skills. By helping him uncover this incident you may earn the Mark of the Seeker.
 2. Dufner sends you to talk to Master Terry (Dion).

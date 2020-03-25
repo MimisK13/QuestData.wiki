@@ -1,11 +1,10 @@
+## Information
 * Quest ID: ```260```
 * Type: ```Repeatable```
 * Race: ```elf```
 * Level: ```6```
-
 * Starting NPC: ```Sentinel Rayen```
 * Location : ```42812; 51138; -2996;```
-
 * Reward : ```8``` adena per ```Orc Amulet``` & ```15``` adena per ```Orc Necklace```
 
 ## Walkthrough

@@ -1,3 +1,12 @@
+## Information
+* Quest ID: ``````
+* Type: ``````
+* Race: ``````
+* Level: ``````
+* Starting NPC: ``````
+* Location : ``````
+* Reward : ``````
+
 ## Walkthrough
 1. Talk to High Summoner Galatea (Gludin). She explains that an outstanding Summoner should possess a high standard of magical powers and a strong sense of willpower. You must create the arcana card which is essential to duels, then duel six Summoners.
 2. Talk to Trader Lara (Dion). She has 5 lists of creatures. She gives you a list at random. You'll need to do this at least 3 times to get 6 cards. If you fail a battle against a summoned creature in steps 3-8, you will need to go back and get more cards.

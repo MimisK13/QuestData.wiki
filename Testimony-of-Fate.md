@@ -1,4 +1,13 @@
-### Walkthrough
+## Information
+* Quest ID: ``````
+* Type: ``````
+* Race: ``````
+* Level: ``````
+* Starting NPC: ``````
+* Location : ``````
+* Reward : ``````
+
+## Walkthrough
 1. Talk to Magister Karia (Giran). She tells you that as you find more hidden knowledge and truth, your race will gain power. Those who uncover the forbidden knowledge will be rewarded with the Mark of Fate to honor the dead of increasing spiritual heritage. 
 2. She sends you to Brother Metheus.
 3. Metheus sends you to the Execution Ground (near the giant guillotine) to kill a Hangman Tree. Return to Metheus.

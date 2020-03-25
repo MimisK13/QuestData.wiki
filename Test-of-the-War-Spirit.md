@@ -1,4 +1,13 @@
-###
+## Information
+* Quest ID: ``````
+* Type: ``````
+* Race: ``````
+* Level: ``````
+* Starting NPC: ``````
+* Location : ``````
+* Reward : ``````
+
+## Walkthrough
 1. Talk to Seer Somak (Dion). He says that you must summon the spirit of dead heroes in the battlefield and utilize their power as your own. To overcome this test, you must uncover the skulls of the four Warriors, Braki the Clever, Kiruna the Brave, Tonar the Super and Hermodt the Indomitable.
 2. Find Shadow Orim, on the east side of a large hill on the north side of Death Pass.
 3. Orim sends you to Cruma Tower to kill 10 Portas, 10 Excuros and 10 Mordeos.

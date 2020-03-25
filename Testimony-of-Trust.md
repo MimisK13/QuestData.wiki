@@ -1,4 +1,13 @@
-### Walkthrough
+## Information
+* Quest ID: ``````
+* Type: ``````
+* Race: ``````
+* Level: ``````
+* Starting NPC: ``````
+* Location : ``````
+* Reward : ``````
+
+## Walkthrough
 1. Talk to High Priest Hollint (Oren). He says that for the Human race to survive in the Chaotic Chronicle, they must earn the trust of the other races and combine forces with them. The Testimony of Trust is for you to become an envoy of Humans, and meet the leaders of each race in the name of Trust.
 2. Talk to Tetrarch Asterios(Elven Village). He sends you to find Leul of Zephyr Winds and Aktea of Verdant Wild.
 3. Head west from towards the waterfall. When you kill a Dryad, Aktea of Verdant Wild will appear. Kill her.

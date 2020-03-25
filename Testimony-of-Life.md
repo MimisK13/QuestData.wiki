@@ -1,4 +1,13 @@
-### Walkthrough
+## Information
+* Quest ID: ``````
+* Type: ``````
+* Race: ``````
+* Level: ``````
+* Starting NPC: ``````
+* Location : ``````
+* Reward : ``````
+
+## Walkthrough
 1. Talk to Master Cardien (Dion). He tells you that great effort and sacrifice of young Elves is needed, for a crisis has struck among the Elves - The Mother Tree has started to wither.
 2. Talk to Tetrarch Asterios (Elven Village).
 3. Talk to Thalia (east of Iris Lake).

@@ -1,4 +1,13 @@
-### Walkthrough
+## Information
+* Quest ID: ``````
+* Type: ``````
+* Race: ``````
+* Level: ``````
+* Starting NPC: ``````
+* Location : ``````
+* Reward : ``````
+
+## Walkthrough
 1. Talk to Prefect Vokian (Giran). He says in order to survive the Chaotic Chronicle, the Orcs must unify all of their tribal kingdoms. If you can subjugate each Orc tribe while representing the Lord, you shall receive the Mark of Glory. Vokian first tests you with a quest for tokens.
 2. Hunt Manashen Gargoyles (in the pit that surrounds the Ivory Tower) for 10 Shards.
 3. Hunt Guardian Basilisks (Death Pass) for 10 Fangs.

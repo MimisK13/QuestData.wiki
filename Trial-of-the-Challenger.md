@@ -1,3 +1,12 @@
+## Information
+* Quest ID: ``````
+* Type: ``````
+* Race: ``````
+* Level: ``````
+* Starting NPC: ``````
+* Location : ``````
+* Reward : `````
+
 ### Walkthrough
 1. Talk to Kash (Dion).
 2. Kash tells you to kill the medusa Shyslassys. Shyslassys and her six pet Cave Basilisks can be found behind the waterfall between Elf and Dark Elf town.

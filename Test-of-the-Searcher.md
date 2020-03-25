@@ -1,4 +1,13 @@
-### Walkthrough
+## Information
+* Quest ID: ``````
+* Type: ``````
+* Race: ``````
+* Level: ``````
+* Starting NPC: ``````
+* Location : ``````
+* Reward : ``````
+
+## Walkthrough
 1. Talk to Master Luther in Hunters Village. In order to past the test, you must receive a recommendation from the former best scout of the kingdom, Alex.
 2. Talk to Alex in Floran Village.
 3. Alexsends you to find his cohort, Militiaman Leirynn, near the bridge to the westernmost windmill south of town.

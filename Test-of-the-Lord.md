@@ -1,3 +1,12 @@
+## Information
+* Quest ID: ``````
+* Type: ``````
+* Race: ``````
+* Level: ``````
+* Starting NPC: ``````
+* Location : ``````
+* Reward : `````
+
 ## Walkthrough
 1. Talk to Flame Lord Kakai. He explains that Overlords are Shamans who lead each Clan, and that you must visit each of the five chiefs to earn their respect to pass the Test of the Lord.
 2. Talk to Urutu Chief Hatos, Neruga Chief Tantus and Atuba Chief Varkees.

@@ -1,4 +1,13 @@
-### Walkthrough
+## Information
+* Quest ID: ``````
+* Type: ``````
+* Race: ``````
+* Level: ``````
+* Starting NPC: ``````
+* Location : ``````
+* Reward : ``````
+
+## Walkthrough
 1. Talk to Warehouse Keeper Valkon(Giran). To earn respect in the Dwarven society as an official guildsman you must the Trial of Guidsman by creating seven journeyman's Rings. To register for the quest you must give Valkon 2000 adena.
 2. Valkon tells you to talk to Blacksmith Altran (Talking Island), but because he is quite irritable, Valkon suggests you take him a Mandragora Berry. (Do so.)
 3. Mandragora Berries are dropped by Mandragora Blossoms and Saplings in the west side of the Execution Grounds. Get a berry.

@@ -1,4 +1,13 @@
-### Walkthrough
+## Information
+* Quest ID: ``````
+* Type: ``````
+* Race: ``````
+* Level: ``````
+* Starting NPC: ``````
+* Location : ``````
+* Reward : ``````
+
+## Walkthrough
 1. Talk to Hermit Santiago. He is on a farm with Piotur, north of the Orc Barracks. He says those who wish to practice divine powers must understand their nature through the Trial of the Pilgrim. The myths that have been passed down are all false, and you must learn about the gods from the very beginning.
 2. Talk to Seer Tanapi(Orc Village).
 3. Head deep into the Cave of Trials, and talk to Ancestor Martankus, whose soul currently rests in a large store head.

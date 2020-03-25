@@ -1,3 +1,12 @@
+## Information
+* Quest ID: ``````
+* Type: ``````
+* Race: ``````
+* Level: ``````
+* Starting NPC: ``````
+* Location : ``````
+* Reward : ``````
+
 ## Walkthrough
 Although the other clan members can participate in this quest, only Clan Leader can initiate it. This walkthrough is addressed to your Clan Leader._
 1. Talk to Sir Kristof Rodemai. He is seeking a clan leader to restore order in the kingdom, but he cannot join forces with someone whose skills are yet unproven. He recommends Witch Kali's test. If you succeed, he will award you the Proof of Alliance that you allows your Clan to increase to Clan Level 4.

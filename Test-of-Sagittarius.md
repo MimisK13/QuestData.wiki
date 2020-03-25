@@ -1,4 +1,13 @@
-### Walkthrough
+## Information
+* Quest ID: ``````
+* Type: ``````
+* Race: ``````
+* Level: ``````
+* Starting NPC: ``````
+* Location : ``````
+* Reward : ``````
+
+## Walkthrough
 1. Talk to Union President Bernard in Hunters Village. Take Bernard's Recommendation to Hamil in Floran Village.
 2. Talk to Hamil by the wind-mill directly south of Floran. He sends you to the Wasteland to find his brother.
 3. Go to the southern entrance to the Wasteland. Follow the path northeast until you get to a house and talk to Aaron Tanford.

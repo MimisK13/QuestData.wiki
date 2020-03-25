@@ -1,4 +1,13 @@
-### Walkthrough
+## Information
+* Quest ID: ``````
+* Type: ``````
+* Race: ``````
+* Level: ``````
+* Starting NPC: ``````
+* Location : ``````
+* Reward : ``````
+
+## Walkthrough
 1. Talk to Magister Mirien (Dion). She explains that in order to pass the Trial of the Scholar you must complete errands given by each of the highest mages. The first person to meet is High Priest Sylvain of the same temple.
 2. Talk to Sylvain, then talk to Maria. Maria sends you to Captain Lucas.
 3. After you talk to Captain Lucas return to Maria. She sends you to talk to Astrologer Creta (Floran).

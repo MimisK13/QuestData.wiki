@@ -1,3 +1,11 @@
+## Information
+* Quest ID: ``````
+* Type: ``````
+* Race: ``````
+* Level: ``````
+* Starting NPC: ``````
+* Location : ``````
+* Reward : ``````
 
 ## Walkthrough
 1. Talk to Priest Manuel. He speaks of the prophecy of the Sacred Flame, and asks you to investigate the truth about the recent appearance of a girl who brings miracles near the lighthouse. He gives you a Crystal Medallion.

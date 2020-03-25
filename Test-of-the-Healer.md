@@ -1,4 +1,13 @@
-### Walkthrough
+## Information
+* Quest ID: ``````
+* Type: ``````
+* Race: ``````
+* Level: ``````
+* Starting NPC: ``````
+* Location : ``````
+* Reward : ``````
+
+## Walkthrough
 1. Talk to Priest Bandellos in Giran. He speaks to you of a prophecy that a girl with the power of Einhasad will appear and purify the world. 
 You must investigate the girl who claims to fulfill the prophecy.
 2. Talk to Perrin. He is by the house at the top of the hill just north of Gludin Harbour.

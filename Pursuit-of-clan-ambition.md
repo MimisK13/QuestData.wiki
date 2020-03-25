@@ -1,3 +1,12 @@
+## Information
+* Quest ID: ``````
+* Type: ``````
+* Race: ``````
+* Level: ``````
+* Starting NPC: ``````
+* Location : ``````
+* Reward : ``````
+
 ## Walkthrough
 1. Talk to Sir Gustaf Athebaldt(Oren). He expresses his desire to aid young and courageous leaders for the future of the kingdom. He promises to give you the Proof of Expectation, which is needed when expanding the clan's powers and influences, should you consent to joining forces with him. Sir Athebaldt asks you to aid him in preparing for the attack against the green dragon Antharas.
 2. Talk to Martien (Giran).
