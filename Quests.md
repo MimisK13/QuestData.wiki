@@ -1,5 +1,5 @@
 
-| Quest id | Quest Name | Race | Level | 2nd Check | Repeat |
+| id | Quest Name | Race | Level | 2nd Check | Repeat |
 | :---: | :---: | :---: | :---: | :---: | :---: | 
 | 001 | [Letters of Love](Letters-of-Love) | ```all``` | 2 | 🥇 | No
 | 002 | [What Women Want](What-Women-Want) | ```Human```, ```Elf``` | 2 | 🥇 | No
