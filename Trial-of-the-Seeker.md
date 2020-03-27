@@ -1,11 +1,11 @@
 ## Information
-* Quest ID: ``````
+* Quest ID: ```213```
 * Type: ``````
 * Race: ``````
-* Level: ``````
-* Starting NPC: ``````
-* Location : ``````
-* Reward : ``````
+* Level: ```37```
+* Starting NPC: ```Master Dufner```
+* Location : ```Giran```
+* Reward : ```Mark of Seeker```
 
 ## Walkthrough
 1. Talk to Master Dufner (Giran). He has sensed and evil in the realm of spirits. To look for clues, he is seeking a warrior who has great evasion and scouting skills. By helping him uncover this incident you may earn the Mark of the Seeker.

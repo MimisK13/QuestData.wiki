@@ -7,7 +7,7 @@
 * Location : ``````
 * Reward : `````
 
-### Walkthrough
+## Walkthrough
 1. Talk to Kash (Dion).
 2. Kash tells you to kill the medusa Shyslassys. Shyslassys and her six pet Cave Basilisks can be found behind the waterfall between Elf and Dark Elf town.
 3. Use the broken key to open the Chests of Shyslassys, and then return to Kash in Dion.

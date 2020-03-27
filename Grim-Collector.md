@@ -7,7 +7,7 @@
 * Location : ```-14005; 126542; -3148;```
 * Reward : ```adena```
 
-### Walkthrough
+## Walkthrough
 1. Talk to Guard Curtis at the south Gate in Gludio.
 2. Talk to Samed behind the building just northwest of the gate. He will give you an Anatomy Diagram.
 3. Hunt skeletons to collect skull1 (50a), Rib Bone1 (15a), Arm Bone1(10a), Spine1 (10a), Thigh Bone1 (10a). 

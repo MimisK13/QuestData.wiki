@@ -1,11 +1,11 @@
 ## Information
-* Quest ID: ``````
+* Quest ID: ```219```
 * Type: ``````
 * Race: ``````
-* Level: ``````
-* Starting NPC: ``````
-* Location : ``````
-* Reward : ``````
+* Level: ```37```
+* Starting NPC: ```Magister Karia```
+* Location : ```Giran```
+* Reward : ```Mark of Fate```
 
 ## Walkthrough
 1. Talk to Magister Karia (Giran). She tells you that as you find more hidden knowledge and truth, your race will gain power. Those who uncover the forbidden knowledge will be rewarded with the Mark of Fate to honor the dead of increasing spiritual heritage. 
@@ -14,10 +14,10 @@
 4. Talk to Master Ixia (Dion). She needs materials.
 5. Kill Tyrants (the middle of the Wastelands) to get 10 Tyrant's Bloods.
 6. Kill Marsh Stakatos and Marsh Spiders (Cruma Swamp) to get 10. Nightshade Roots and 10 Marsh Spider Fluids.
-7.
-8.
-9.
-10.
+7. Kill Dead Seekers (Execution Ground) to get 10 Dead Seakers Drugs.
+8. Kill Medusas (east from Giran) to get 10 Medusa Ichors.
+9. Talk to Metheus. He gives you the Elder's Skull to give to Kaira.
+10. Talk to Kaira. She conjures Adler's Spirit. Talk to Adler, who sends you to Magister Roa.
 11. Talk to Magister Roa. She gives you a receipt.
 12. Talk to Warehouse Keeper Norman (Gludin). Now return to Kaira.
 To continue, you must be Level 38.
